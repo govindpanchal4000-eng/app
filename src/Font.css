@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Oi&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mea+Culpa&family=Oi&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mea+Culpa&family=Oi&family=Sue+Ellen+Francisco&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
+
+
+.oi-regular {
+  font-family: "Oi", serif;
+}
+
+.mea-culpa-regular {
+  font-family: "Mea Culpa", cursive;
+}
+
+.sue-ellen-francisco-regular {
+  font-family: "Sue Ellen Francisco", cursive;
+}
+
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+
+}
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+}
+
+.bitcount-single {
+  font-family: "Bitcount Single", system-ui;
+}
